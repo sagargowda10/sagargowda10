@@ -46,7 +46,7 @@ I enjoy building practical software solutions using Java, Spring Boot, Python, a
 
 | Institution | Program | Duration | Score | Location |
 | --- | --- | --- | --- | --- |
-| **Vidyavardhaka College of Engineering** | Bachelor of Engineering in Information Science and Engineering | 2023 – 2027 | CGPA: 8.21 | Mysuru, India |
+| **Vidyavardhaka College of Engineering** | Bachelor of Engineering in Information Science and Engineering | 2023 – 2027 | CGPA: 8.23 | Mysuru, India |
 | **Excellent PU College** | Pre-University | 2021 – 2023 | 92.50% | Moodabidri, Karnataka |
 | **J.V.S School** | Secondary School | 2021 | 90.72% | Chikmagalur, Karnataka |
 
